@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Colorida</title>
+  <link rel = "stylesheet" href = "style.css" type = "text/css">
+</head>
+<body>
+
+  <div class="calculadora">
+    <input type="text" id="pantalla" disabled>
+    <div class="botones">
+      <button class="funcion" onclick="borrar()">C</button>
+      <button class="operador" onclick="agregar('/')">/</button>
+      <button class="operador" onclick="agregar('*')">*</button>
+      <button class="funcion" onclick="borrarUno()">⌫</button>
+
+      <button class="numero" onclick="agregar('7')">7</button>
+      <button class="numero" onclick="agregar('8')">8</button>
+      <button class="numero" onclick="agregar('9')">9</button>
+      <button class="operador" onclick="agregar('-')">-</button>
+
+      <button class="numero" onclick="agregar('4')">4</button>
+      <button class="numero" onclick="agregar('5')">5</button>
+      <button class="numero" onclick="agregar('6')">6</button>
+      <button class="operador" onclick="agregar('+')">+</button>
+
+      <button class="numero" onclick="agregar('1')">1</button>
+      <button class="numero" onclick="agregar('2')">2</button>
+      <button class="numero" onclick="agregar('3')">3</button>
+      <button class="igual" onclick="calcular()">=</button>
+
+      <button class="numero cero" onclick="agregar('0')">0</button>
+      <button class="numero" onclick="agregar('.')">.</button>
+    </div>
+  </div>
+
+  <script src = "main.js"></script>
+
+</body>
+</html>

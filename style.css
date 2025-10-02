@@ -1,0 +1,87 @@
+body {
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .calculadora {
+      background: #1e1e2f;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      width: 300px;
+    }
+
+    #pantalla {
+      width: 100%;
+      height: 50px;
+      font-size: 26px;
+      text-align: right;
+      margin-bottom: 15px;
+      padding: 10px;
+      border: none;
+      background: #f3f3f3;
+      border-radius: 8px;
+      color: #333;
+    }
+
+    .botones {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    button {
+      padding: 20px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s ease-in-out;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    /* Colores por tipo */
+    .numero {
+      background: #4caf50;
+      color: white;
+    }
+
+    .numero:hover {
+      background: #45a049;
+    }
+
+    .operador {
+      background: #2196f3;
+      color: white;
+    }
+
+    .operador:hover {
+      background: #1976d2;
+    }
+
+    .funcion {
+      background: #f44336;
+      color: white;
+    }
+
+    .funcion:hover {
+      background: #d32f2f;
+    }
+
+    .igual {
+      background: #ff9800;
+      color: white;
+    }
+
+    .igual:hover {
+      background: #fb8c00;
+    }
+
+    .cero {
+      grid-column: span 2;
+    }
